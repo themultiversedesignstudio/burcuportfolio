@@ -33,7 +33,10 @@ export default function HomePage() {
         ))}
       </section>
 
-      <section className="px-5 pt-24 md:px-10 md:pt-36">
+      <section id="about" className="px-5 pt-24 md:px-10 md:pt-36">
+        <h2 className="text-section mb-12 font-bold lowercase leading-none tracking-[-0.06em] text-cream md:mb-16">
+          about me
+        </h2>
         <ResumePanel />
       </section>
     </div>
