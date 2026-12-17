@@ -148,23 +148,22 @@ export function ResumePanel() {
             East of Eden — John Steinbeck
           </figcaption>
         </figure>
+        <section className="mt-12">
+          <h2 className="text-section font-medium tracking-tight text-cream">
+            Skills
+          </h2>
+          <ul className="mt-6 flex flex-wrap gap-3">
+            {skills.map((skill) => (
+              <li
+                key={skill}
+                className="text-ui rounded-2xl border border-cream/15 bg-[#1c1c1c] px-4 py-2.5 text-cream"
+              >
+                {skill}
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
-
-      <section className="mt-16 border-t border-cream/15 pt-10 md:col-span-2 md:mt-20">
-        <h2 className="text-section font-medium tracking-tight text-cream">
-          Skills
-        </h2>
-        <ul className="mt-8 flex flex-wrap gap-3">
-          {skills.map((skill) => (
-            <li
-              key={skill}
-              className="text-ui rounded-2xl border border-cream/15 bg-[#1c1c1c] px-4 py-2.5 text-cream"
-            >
-              {skill}
-            </li>
-          ))}
-        </ul>
-      </section>
     </div>
   );
 }
