@@ -1,7 +1,6 @@
-import Image from "next/image";
 import { BrainBadge } from "@/components/brain-badge";
-import { Button } from "@/components/ui/button";
 import { ProjectCard } from "@/components/project-card";
+import { ResumePanel } from "@/components/resume-panel";
 import { projects, site } from "@/lib/site";
 
 export default function HomePage() {
@@ -32,54 +31,8 @@ export default function HomePage() {
           delivery.
         </h2>
 
-        <div className="mt-16 grid gap-12 md:grid-cols-3 md:items-start">
-          <Image
-            src="/images/home/portrait.jpg"
-            alt="Burcu Payidarol, a young woman with dark hair in a black sweater, facing the camera on a white background"
-            width={900}
-            height={1200}
-            className="h-auto w-full rounded-[28px] object-cover"
-          />
-
-          <div>
-            <h3 className="text-base text-cream-soft">why work with me</h3>
-            <p className="text-copy mt-5">
-              The best products come from real collaboration. You get a
-              strategic partner who learns your business, your users, and your
-              goals, then helps you grow through product strategy and ideas
-              that land with both users and stakeholders.
-            </p>
-            <Button
-              asChild
-              className="mt-8 h-auto rounded-full bg-cream-pill px-5 py-2.5 text-sm font-medium text-ink hover:bg-cream"
-            >
-              <a href={site.resumeHref} download>
-                Download resume
-              </a>
-            </Button>
-          </div>
-
-          <div>
-            <h3 className="text-base text-cream-soft">when I&apos;m not designing</h3>
-            <p className="text-copy mt-5">
-              You&apos;ll find me exploring NYC&apos;s coffee scene, getting lost
-              in a good book, traveling to new places, or analyzing
-              opportunities in the stock market.
-            </p>
-            <p className="mt-10 text-base text-cream-soft">Currently reading</p>
-            <figure className="mt-3">
-              <Image
-                src="/images/home/east-of-eden.jpg"
-                alt="East of Eden by John Steinbeck book cover"
-                width={400}
-                height={600}
-                className="h-auto w-full max-w-[240px] object-cover"
-              />
-              <figcaption className="mt-2 text-base text-cream-soft">
-                East of Eden — John Steinbeck
-              </figcaption>
-            </figure>
-          </div>
+        <div className="mt-16">
+          <ResumePanel />
         </div>
       </section>
     </div>
