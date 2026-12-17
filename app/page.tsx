@@ -34,15 +34,7 @@ export default function HomePage() {
       </section>
 
       <section className="px-5 pt-24 md:px-10 md:pt-36">
-        <h2 className="text-section max-w-5xl font-normal leading-[1.12] tracking-tight text-cream">
-          I&apos;m Burcu, a NYC-based Product Designer specializing in end-to-end
-          product design, from user research and strategy to execution and
-          delivery.
-        </h2>
-
-        <div className="mt-16">
-          <ResumePanel />
-        </div>
+        <ResumePanel />
       </section>
     </div>
   );
