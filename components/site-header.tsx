@@ -18,20 +18,20 @@ export function SiteHeader() {
         >
           <Link
             href="/"
-            className="justify-self-start text-[15px] font-medium tracking-tight text-cream"
+            className="text-ui justify-self-start font-medium tracking-tight text-cream"
             onClick={() => setOpen(false)}
           >
             {site.name}
           </Link>
           <Link
             href="/about-me"
-            className="hidden justify-self-center text-[15px] font-medium tracking-tight text-cream md:block"
+            className="text-ui hidden justify-self-center font-medium tracking-tight text-cream md:block"
           >
             about me
           </Link>
           <Link
             href="/#start-a-project"
-            className="hidden justify-self-end text-[15px] font-medium tracking-tight text-cream md:block"
+            className="text-ui hidden justify-self-end font-medium tracking-tight text-cream md:block"
           >
             start a project
           </Link>
@@ -46,7 +46,7 @@ export function SiteHeader() {
             onClick={() => setOpen((value) => !value)}
           >
             {open ? (
-              <span className="text-2xl leading-none" aria-hidden>
+              <span className="text-section leading-none" aria-hidden>
                 ×
               </span>
             ) : (
@@ -68,28 +68,28 @@ export function SiteHeader() {
         <div className="flex flex-col items-start gap-5">
           <Link
             href="/about-me"
-            className="text-4xl font-bold tracking-tight text-cream"
+            className="text-section font-bold tracking-tight text-cream"
             onClick={() => setOpen(false)}
           >
             about me
           </Link>
           <Link
             href="/#start-a-project"
-            className="text-4xl font-bold tracking-tight text-cream"
+            className="text-section font-bold tracking-tight text-cream"
             onClick={() => setOpen(false)}
           >
             start a project
           </Link>
           <Link
             href="/#work"
-            className="text-4xl font-bold tracking-tight text-cream"
+            className="text-section font-bold tracking-tight text-cream"
             onClick={() => setOpen(false)}
           >
             work
           </Link>
           <Button
             asChild
-            className="mt-2 h-auto rounded-full bg-cream-pill px-5 py-2.5 text-sm font-medium text-ink hover:bg-cream"
+            className="text-ui mt-2 h-auto rounded-full bg-cream-pill px-5 py-2.5 font-medium text-ink hover:bg-cream"
           >
             <a href={site.resumeHref} download>
               download resume

@@ -101,7 +101,7 @@
   }
 
   body {
-    @apply bg-background text-foreground antialiased;
+    @apply bg-background text-foreground text-[15px] antialiased;
     font-weight: 400;
     letter-spacing: -0.01em;
   }
@@ -121,12 +121,24 @@
 }
 
 @layer components {
-  .text-copy {
-    @apply text-[1.5rem] font-normal leading-snug tracking-[-0.01em] text-cream md:text-[1.75rem];
+  .text-display {
+    @apply text-[clamp(3.8rem,10vw,8.5rem)];
   }
 
-  .text-copy-lg {
-    @apply text-[1.75rem] font-normal leading-snug tracking-[-0.01em] text-cream md:text-[2.25rem];
+  .text-section {
+    @apply text-[clamp(1.8rem,4vw,3.2rem)];
+  }
+
+  .text-body {
+    @apply text-[1.375rem] leading-snug;
+  }
+
+  .text-ui {
+    @apply text-[15px];
+  }
+
+  .text-meta {
+    @apply text-[13px];
   }
 
   .case-type {

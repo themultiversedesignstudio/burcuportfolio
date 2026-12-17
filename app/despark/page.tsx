@@ -27,7 +27,7 @@ export default function DesparkPage() {
 
       <div className="px-5 md:px-10">
         <section className="mt-16">
-          <p className="text-base text-cream-soft">Project Overview</p>
+          <p className="text-meta text-cream-soft">Project Overview</p>
           <h2 className="case-type mt-4 text-cream">
             Web platform for user research that connects companies with target
             users and provides them with cryto currency as incentives.
@@ -66,7 +66,7 @@ export default function DesparkPage() {
         />
 
         <div className="mt-16">
-          <p className="text-base text-cream-soft">Solutions</p>
+          <p className="text-meta text-cream-soft">Solutions</p>
           <h3 className="case-type mt-3 text-purple">
             1. Simplified Mission Interview Experience
           </h3>
@@ -140,7 +140,7 @@ export default function DesparkPage() {
         </CaseSection>
 
         <section className="mt-16 md:mt-24">
-          <h2 className="text-[clamp(1.8rem,4vw,3.2rem)] font-medium tracking-tight text-cream">
+          <h2 className="text-section font-medium tracking-tight text-cream">
             Final Design
           </h2>
           <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
@@ -168,7 +168,7 @@ export default function DesparkPage() {
         </section>
 
         <section className="mt-16 md:mt-24">
-          <h2 className="text-[clamp(1.8rem,4vw,3.2rem)] font-medium tracking-tight text-cream">
+          <h2 className="text-section font-medium tracking-tight text-cream">
             Reflection
           </h2>
           <CaseCopy>

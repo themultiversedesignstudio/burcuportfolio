@@ -46,7 +46,7 @@ export default function NeurocyclePage() {
 
       <div className="px-5 md:px-10">
         <section className="mt-16">
-          <p className="text-base text-cream-soft">Project Overview</p>
+          <p className="text-meta text-cream-soft">Project Overview</p>
           <h2 className="case-type mt-4 text-cream">
             Led the end-to-end redesign of Dr. Leaf’s 5-step program into a
             structured, gamified experience designed to support lasting behavior
@@ -83,7 +83,7 @@ export default function NeurocyclePage() {
         />
 
         <div className="mt-16">
-          <p className="text-base text-cream-soft">Solutions</p>
+          <p className="text-meta text-cream-soft">Solutions</p>
           <h3 className="case-type mt-3 text-pink">
             1. Optimized account creation to increase onboarding conversion
           </h3>
@@ -149,16 +149,16 @@ export default function NeurocyclePage() {
           </CaseCopy>
           <dl className="mx-auto mt-8 grid max-w-xl grid-cols-3 gap-6 text-center text-cream">
             <div>
-              <dt className="text-4xl font-bold tracking-tight">86%</dt>
-              <dd className="mt-1 text-base text-cream-soft">female</dd>
+              <dt className="text-section font-bold tracking-tight">86%</dt>
+              <dd className="mt-1 text-meta text-cream-soft">female</dd>
             </div>
             <div>
-              <dt className="text-4xl font-bold tracking-tight">12%</dt>
-              <dd className="mt-1 text-base text-cream-soft">male</dd>
+              <dt className="text-section font-bold tracking-tight">12%</dt>
+              <dd className="mt-1 text-meta text-cream-soft">male</dd>
             </div>
             <div>
-              <dt className="text-4xl font-bold tracking-tight">2%</dt>
-              <dd className="mt-1 text-base text-cream-soft">nonbinary</dd>
+              <dt className="text-section font-bold tracking-tight">2%</dt>
+              <dd className="mt-1 text-meta text-cream-soft">nonbinary</dd>
             </div>
           </dl>
         </CaseSection>
@@ -218,7 +218,7 @@ export default function NeurocyclePage() {
         </CaseSection>
 
         <section className="mt-16 md:mt-24">
-          <p className="text-base text-cream-soft">Color</p>
+          <p className="text-meta text-cream-soft">Color</p>
           <h2 className="case-type mt-3 text-pink">
             Primary Colors
           </h2>
@@ -236,14 +236,14 @@ export default function NeurocyclePage() {
         </section>
 
         <section className="mt-16 md:mt-24">
-          <h2 className="text-[clamp(1.8rem,4vw,3.2rem)] font-medium tracking-tight text-cream">
+          <h2 className="text-section font-medium tracking-tight text-cream">
             Final Design
           </h2>
           <PhoneStrip images={finalPhones} />
         </section>
 
         <section className="mt-16 md:mt-24">
-          <h2 className="text-[clamp(1.8rem,4vw,3.2rem)] font-medium tracking-tight text-cream">
+          <h2 className="text-section font-medium tracking-tight text-cream">
             Reflection
           </h2>
           <CaseCopy>

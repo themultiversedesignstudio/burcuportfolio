@@ -50,7 +50,7 @@ export default function SplytPage() {
 
       <div className="px-5 md:px-10">
         <section className="mt-16">
-          <p className="text-base text-cream-soft">Project Overview</p>
+          <p className="text-meta text-cream-soft">Project Overview</p>
           <h2 className="case-type mt-4 text-cream">
             a peer-to-peer payment app designed to simplify bill-splitting among
             friends at restaurants.
@@ -92,7 +92,7 @@ export default function SplytPage() {
         />
 
         <div className="mt-16">
-          <p className="text-base text-cream-soft">Solutions</p>
+          <p className="text-meta text-cream-soft">Solutions</p>
           <h3 className="case-type mt-3 text-purple">
             1. Enabled moderators to check the original receipt
           </h3>
@@ -185,8 +185,8 @@ export default function SplytPage() {
         </CaseSection>
 
         <section className="mt-16 md:mt-24">
-          <p className="text-base text-cream-soft">User Persona</p>
-          <h2 className="mt-3 text-[clamp(1.5rem,3vw,2.2rem)] font-medium text-purple">
+          <p className="text-meta text-cream-soft">User Persona</p>
+          <h2 className="mt-3 text-section font-medium text-purple">
             20 years old | Business Major
           </h2>
           <div className="mt-8 grid items-start gap-10 md:grid-cols-[280px_1fr]">
@@ -196,7 +196,7 @@ export default function SplytPage() {
               className="mt-0"
             />
             <div>
-              <p className="text-base text-cream-soft">user story:</p>
+              <p className="text-meta text-cream-soft">user story:</p>
               <p className="case-type mt-4 text-cream">
                 Jordan is a busy college student juggling classes, a part-time
                 job, and an active social life. He and his friends often go out
@@ -205,7 +205,7 @@ export default function SplytPage() {
                 usually organizes group activities — but hates having to
                 constantly remind friends to pay him back.
               </p>
-              <p className="mt-8 text-base text-cream-soft">goals:</p>
+              <p className="mt-8 text-meta text-cream-soft">goals:</p>
               <CaseList
                 items={[
                   "Split bills easily without awkward reminders.",
@@ -246,14 +246,14 @@ export default function SplytPage() {
         </CaseSection>
 
         <section className="mt-16 md:mt-24">
-          <h2 className="text-[clamp(1.8rem,4vw,3.2rem)] font-medium tracking-tight text-cream">
+          <h2 className="text-section font-medium tracking-tight text-cream">
             Final Design
           </h2>
           <PhoneStrip images={finalPhones} />
         </section>
 
         <section className="mt-16 md:mt-24">
-          <h2 className="text-[clamp(1.8rem,4vw,3.2rem)] font-medium tracking-tight text-cream">
+          <h2 className="text-section font-medium tracking-tight text-cream">
             Reflection
           </h2>
           <CaseCopy>

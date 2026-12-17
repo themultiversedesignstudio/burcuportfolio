@@ -15,11 +15,11 @@ export function GetInTouch() {
         href={site.mailto}
         className="mx-auto flex max-w-[1280px] flex-col items-center justify-center gap-6 text-cream md:flex-row md:gap-10"
       >
-        <span className="font-bold lowercase leading-none tracking-[-0.06em] text-[clamp(3.5rem,12vw,9rem)]">
+        <span className="text-display font-bold lowercase leading-none tracking-[-0.06em]">
           get in
         </span>
         <BrainBadge className="size-20 md:size-28" />
-        <span className="font-bold lowercase leading-none tracking-[-0.06em] text-[clamp(3.5rem,12vw,9rem)]">
+        <span className="text-display font-bold lowercase leading-none tracking-[-0.06em]">
           touch
         </span>
       </a>

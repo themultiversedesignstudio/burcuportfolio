@@ -33,10 +33,10 @@ export function ProjectCard({
             sizes={bleed ? "(min-width: 768px) 896px, 100vw" : "(min-width: 768px) 640px, 100vw"}
           />
         </div>
-        <Heading className="mt-5 text-[28px] font-medium tracking-tight text-[#9c9a95] md:text-[32px]">
+        <Heading className="mt-5 text-[30px] font-medium leading-[1.15] tracking-tight text-[#9c9a95]">
           {project.title}
         </Heading>
-        <p className="text-copy mt-3">
+        <p className="text-body mt-3 text-cream">
           {project.types} {project.blurb}
         </p>
       </Link>
