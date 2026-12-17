@@ -31,6 +31,16 @@ export function ResumePanel() {
   return (
     <div className="grid items-start gap-14 md:grid-cols-[minmax(280px,420px)_minmax(0,1fr)] md:gap-x-16 lg:gap-x-24">
       <aside>
+        <div className="mb-5 overflow-hidden rounded-[24px]">
+          <Image
+            src="/images/home/portrait.jpg"
+            alt="Burcu Payidarol, a young woman with dark hair in a black sweater, facing the camera on a white background"
+            width={900}
+            height={1200}
+            className="aspect-[4/5] h-auto w-full object-cover object-top"
+            priority
+          />
+        </div>
         <h2 className="text-[1.7rem] font-semibold tracking-tight text-cream">
           {site.displayName}
         </h2>
