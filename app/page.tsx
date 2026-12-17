@@ -1,6 +1,7 @@
 import { BrainBadge } from "@/components/brain-badge";
 import { ProjectCard } from "@/components/project-card";
 import { ResumePanel } from "@/components/resume-panel";
+import { Button } from "@/components/ui/button";
 import { projects, site } from "@/lib/site";
 
 export default function HomePage() {
@@ -16,6 +17,14 @@ export default function HomePage() {
         <p className="max-w-[40rem] text-left text-[1.25rem] font-normal leading-snug tracking-[-0.01em] text-cream md:text-[1.375rem]">
           {site.tagline}
         </p>
+        <Button
+          asChild
+          className="mt-6 h-auto rounded-full bg-cream-pill px-5 py-2.5 text-sm font-medium text-ink hover:bg-cream"
+        >
+          <a href={site.resumeHref} download>
+            Download resume
+          </a>
+        </Button>
       </section>
 
       <section id="work" className="space-y-16 pt-4 md:space-y-24">
