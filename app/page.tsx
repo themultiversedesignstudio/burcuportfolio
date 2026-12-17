@@ -8,7 +8,7 @@ export default function HomePage() {
   return (
     <div className="mx-auto w-full max-w-[1440px]">
       <section className="px-5 pb-10 pt-8 md:px-10 md:pb-16 md:pt-12">
-        <h1 className="text-display relative mb-[0.16em] w-fit pr-[0.62em] font-bold lowercase leading-[0.86] tracking-[-0.06em] text-cream md:whitespace-nowrap">
+        <h1 className="text-display relative mx-auto mb-[0.16em] w-fit pr-[0.62em] text-center font-bold lowercase leading-[0.86] tracking-[-0.06em] text-cream md:whitespace-nowrap">
           burcu{" "}
           <br className="md:hidden" />
           payidarol
