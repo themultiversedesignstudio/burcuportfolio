@@ -7,14 +7,14 @@ import { projects, site } from "@/lib/site";
 export default function HomePage() {
   return (
     <div className="mx-auto w-full max-w-[1440px]">
-      <section className="px-5 pb-10 pt-8 md:px-10 md:pb-16 md:pt-12">
+      <section className="px-5 pb-10 pt-8 text-center md:px-10 md:pb-16 md:pt-12">
         <h1 className="text-display relative mx-auto mb-[0.16em] w-fit pr-[0.62em] text-center font-bold lowercase leading-[0.86] tracking-[-0.06em] text-cream md:whitespace-nowrap">
           burcu{" "}
           <br className="md:hidden" />
           payidarol
           <BrainBadge className="absolute bottom-[0.02em] right-0 size-[0.55em]" />
         </h1>
-        <p className="text-body max-w-[40rem] text-left font-normal tracking-[-0.01em] text-cream">
+        <p className="text-body mx-auto max-w-[40rem] font-normal tracking-[-0.01em] text-cream">
           {site.tagline}
         </p>
         <Button
