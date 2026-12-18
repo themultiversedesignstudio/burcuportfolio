@@ -6,7 +6,7 @@ export function SiteFooter() {
   return (
     <footer className="mt-auto bg-ink text-cream">
       <GetInTouch />
-      <div className="mx-auto grid max-w-[1440px] gap-10 px-5 pb-10 pt-16 text-center md:grid-cols-3 md:px-10">
+      <div className="mx-auto grid max-w-[1440px] gap-10 px-5 pb-10 pt-16 md:grid-cols-3 md:px-10">
         <div className="text-ui space-y-1 leading-8 text-cream">
           <p>
             Email:{" "}
@@ -17,7 +17,7 @@ export function SiteFooter() {
           <p>Based in: {site.location}</p>
           <p>Available for: {site.availability}</p>
         </div>
-        <div>
+        <div className="md:justify-self-end">
           <p className="text-meta mb-2 text-cream-soft">pages</p>
           <ul className="text-ui space-y-1">
             <li>
@@ -37,7 +37,7 @@ export function SiteFooter() {
             </li>
           </ul>
         </div>
-        <div>
+        <div className="md:justify-self-end">
           <p className="text-meta mb-2 text-cream-soft">socials</p>
           <ul className="text-ui space-y-1">
             <li>
@@ -56,7 +56,7 @@ export function SiteFooter() {
       <p className="text-display mx-auto max-w-[1440px] overflow-hidden px-5 pb-6 text-center font-bold lowercase leading-[0.8] tracking-[-0.07em] text-cream md:px-10">
         {site.name}
       </p>
-      <p className="text-meta px-5 pb-8 text-center text-cream-soft md:px-10">
+      <p className="text-meta px-5 pb-8 text-cream-soft md:px-10">
         © 2026 {site.name}, all rights reserved
       </p>
     </footer>
