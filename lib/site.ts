@@ -8,7 +8,7 @@ export const site = {
   location: "nyc",
   availability: "Freelance Projects & Full-Time",
   tagline:
-    "Product Designer crafting strategic products that build trust, attract customers, and fuel growth.",
+    "Product Designer and leader crafting strategic products that build trust, attract customers, and fuel growth.",
 } as const;
 
 export const projects = [
