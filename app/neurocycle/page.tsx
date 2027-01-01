@@ -133,7 +133,7 @@ export default function NeurocyclePage() {
         >
           <CaseCopy>
             <p>
-              User research surverying 1000+ users revealed that many users felt
+              User research surveying 1000+ users revealed that many users felt
               uncertain about subscription expectations and onboarding
               requirements before experiencing the product&apos;s value.
               Confusing free trial language, lengthy account creation, and a 20+
@@ -211,7 +211,7 @@ export default function NeurocyclePage() {
             <p>
               To better understand friction points in the legacy experience, the
               team analyzed 1,000+ user survey responses, usability findings,
-              and behavioral patterns across the 63-day program. survey data was
+              and behavioral patterns across the 63-day program. Survey data was
               first organized and categorized in Excel, then further analyzed in
               R Studio.
             </p>
@@ -235,7 +235,7 @@ export default function NeurocyclePage() {
 
         <CaseSection
           label="User Survey Key Finding"
-          heading="Onboarding confusion and unclear expectation"
+          heading="Onboarding confusion and unclear expectations"
         >
           <CaseCopy>
             <p>
@@ -247,7 +247,7 @@ export default function NeurocyclePage() {
 
         <CaseSection
           label="Competitive Analysis"
-          heading="Bandaid solution"
+          heading="Band-aid solution"
         >
           <CaseCopy>
             <p>
@@ -294,8 +294,8 @@ export default function NeurocyclePage() {
           </h2>
           <CaseCopy>
             <p>
-              The primary colors were taken using the characters colors as well
-              as the stakeholders request of lime green aligning with her
+              The primary colors were taken using the character’s colors as well
+              as the stakeholder’s request of lime green aligning with her
               existing brands.
             </p>
           </CaseCopy>

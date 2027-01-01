@@ -16,7 +16,7 @@ export const projects = [
     slug: "neurocycle",
     name: "neurocycle",
     title: "Neurocycle (redesigned)",
-    types: "(B2C,B2B)",
+    types: "(B2C, B2B)",
     blurb:
       "Shipped the earlier version of the app, which decreased user error by 40% and improved App Store ratings from 3.2 to 4.0 and Google Play from 3.0 to 3.8. Led the newer end-to-end redesign shown in the case study, which is separate work.",
     href: "/neurocycle",
