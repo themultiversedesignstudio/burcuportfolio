@@ -30,11 +30,11 @@ export default function DesparkPage() {
           <p className="text-meta text-cream-soft">Project Overview</p>
           <h2 className="case-type mt-4 text-cream">
             Web platform for user research that connects companies with target
-            users and provides them with cryto currency as incentives.
+            users and provides them with cryptocurrency as incentives.
           </h2>
           <CaseMeta
             items={[
-              { label: "Project Type", value: "b2b, b2c, sAAS" },
+              { label: "Project Type", value: "b2b, b2c, saas" },
               { label: "My Role", value: "ux ui designer" },
               { label: "Year", value: "2023" },
               { label: "Users", value: "30,000" },

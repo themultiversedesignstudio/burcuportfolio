@@ -4,7 +4,7 @@ export default function NotFound() {
   return (
     <div className="flex min-h-[70vh] flex-col items-center justify-center px-5 text-center">
       <h1 className="text-section max-w-3xl font-bold leading-[0.95] tracking-[-0.04em] text-cream">
-        Ooops! This page doesn&apos;t exist.
+        Oops! This page doesn&apos;t exist.
       </h1>
       <Link
         href="/"

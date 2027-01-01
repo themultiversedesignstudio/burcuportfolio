@@ -52,7 +52,7 @@ export default function SplytPage() {
         <section className="mt-16">
           <p className="text-meta text-cream-soft">Project Overview</p>
           <h2 className="case-type mt-4 text-cream">
-            a peer-to-peer payment app designed to simplify bill-splitting among
+            A peer-to-peer payment app designed to simplify bill-splitting among
             friends at restaurants.
           </h2>
           <CaseMeta
@@ -110,7 +110,7 @@ export default function SplytPage() {
 
         <div className="mt-16">
           <h3 className="case-type text-purple">
-            2. Introduced asynchronouse payments for faster checkout
+            2. Introduced asynchronous payments for faster checkout
           </h3>
           <CaseList
             items={[
@@ -127,12 +127,12 @@ export default function SplytPage() {
 
         <div className="mt-16">
           <h3 className="case-type text-purple">
-            3. Give moderators full visibility into group activity
+            3. Gave moderators full visibility into group activity
           </h3>
           <CaseList
             items={[
               "Reduced the need for manual follow-ups and payment confirmation outside the app.",
-              "Helped reduce user drop-off and support requests related to unclear payment status",
+              "Helped reduce user drop-off and support requests related to unclear payment status.",
             ]}
           />
           <CaseFigure
@@ -157,7 +157,7 @@ export default function SplytPage() {
         </CaseSection>
 
         <CaseSection
-          label="User research"
+          label="User Research"
           heading="Frustration, time pressure, and limited control: key user pain points"
           accent="purple"
         >
@@ -172,8 +172,8 @@ export default function SplytPage() {
             items={[
               "Frustration with payments and receipts",
               "Time constraints",
-              "limited control and transparency in group interactions",
-              "Confusion from unclear workflows, and inconsistencies across features.",
+              "Limited control and transparency in group interactions",
+              "Confusion from unclear workflows, and inconsistencies across features",
             ]}
           />
           <CaseCopy>
