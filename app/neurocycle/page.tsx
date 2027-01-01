@@ -62,11 +62,11 @@ export default function NeurocyclePage() {
           </h2>
           <CaseCopy>
             <p>
-              This case study shows the newer redesign. Brain Prep, the
-              breathing exercise, is live in the app, and the rest of the
-              redesign is still rolling out. It is separate from the version of
-              the app I shipped before it, and that earlier version&apos;s
-              results are in the next section.
+              This case study shows the newer redesign. Brain Prep exercises
+              are live in the app, and the rest of the redesign is still
+              rolling out. It is separate from the version of the app I shipped
+              before it, and that earlier version&apos;s results are in the
+              next section.
             </p>
           </CaseCopy>
           <CaseMeta
@@ -76,7 +76,7 @@ export default function NeurocyclePage() {
               { label: "Year", value: "2024" },
               {
                 label: "Status",
-                value: "brain prep breathing exercise live, rest rolling out",
+                value: "brain prep exercises live, rest rolling out",
               },
             ]}
           />
@@ -90,7 +90,8 @@ export default function NeurocyclePage() {
             <p>
               As Head of Product Design, I shipped a version of the Neurocycle
               app before this redesign. The results below are from that earlier
-              version, not from the redesign in this case study.
+              version, not from the redesign in this case study. They were
+              measured around June 2024.
             </p>
           </CaseCopy>
           <dl className="mx-auto mt-8 grid max-w-xl grid-cols-2 gap-6 text-center text-cream">
@@ -183,7 +184,8 @@ export default function NeurocyclePage() {
 
         <div className="mt-16">
           <p className="text-meta text-cream-soft">
-            Live in the app: Brain Prep, the breathing exercise
+            Live in the app: Brain Prep exercises. The one shown here is a
+            visualization exercise.
           </p>
           <h3 className="case-type mt-3 text-pink">
             3. Replaced lengthy introductions with an optional engaging exercise
