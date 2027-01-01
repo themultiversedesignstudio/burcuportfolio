@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import {
   CaseCopy,
   CaseFigure,
@@ -14,8 +15,15 @@ import {
 export const metadata: Metadata = {
   title: "Neurocycle — onboarding redesign",
   description:
-    "End-to-end redesign of Dr. Leaf’s Neurocycle program: clearer onboarding, a modernized Brain-Ee character, and a 40% drop in user error.",
+    "Newer end-to-end redesign of Dr. Leaf’s Neurocycle program: clearer onboarding and a modernized Brain-Ee character. Separate from the earlier shipped version, which reduced user errors by 40%.",
 };
+
+const shippedResults = [
+  { value: "40%", label: "fewer user errors" },
+  { value: "22%", label: "higher retention" },
+  { value: "3.2 to 4.0", label: "App Store rating" },
+  { value: "3.0 to 3.8", label: "Google Play rating" },
+];
 
 const finalPhones = [
   { src: "/images/neurocycle/sokjhWduoul6dkvsqhxk3KJNJe0.png", alt: "Neurocycle splash screen with Brain-Ee" },
@@ -52,14 +60,72 @@ export default function NeurocyclePage() {
             structured, gamified experience designed to support lasting behavior
             change and reinforce positive daily habits.
           </h2>
+          <CaseCopy>
+            <p>
+              This case study shows the newer redesign. Brain Prep exercises
+              are live in the app, and the rest of the redesign is still
+              rolling out. It is separate from the version of the app I shipped
+              before it, and that earlier version&apos;s results are in the
+              next section.
+            </p>
+          </CaseCopy>
           <CaseMeta
             items={[
               { label: "Project Type", value: "b2b, b2c" },
               { label: "My Role", value: "head of product design" },
               { label: "Year", value: "2024" },
+              {
+                label: "Status",
+                value: "brain prep exercises live, rest rolling out",
+              },
             ]}
           />
         </section>
+
+        <CaseSection
+          label="Earlier Shipped Version"
+          heading="The version I shipped before this redesign delivered measurable product improvements"
+        >
+          <CaseCopy>
+            <p>
+              As Head of Product Design, I shipped a version of the Neurocycle
+              app before this redesign. The results below are from that earlier
+              version, not from the redesign in this case study. They were
+              measured around June 2024.
+            </p>
+          </CaseCopy>
+          <dl className="mx-auto mt-8 grid max-w-xl grid-cols-2 gap-6 text-center text-cream">
+            {shippedResults.map((result) => (
+              <div key={result.label}>
+                <dt className="text-section font-bold tracking-tight">
+                  {result.value}
+                </dt>
+                <dd className="mt-1 text-meta text-cream-soft">
+                  {result.label}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <CaseCopy>
+            <p>
+              The screens marked BEFORE in this case study show the app before
+              this redesign.
+            </p>
+          </CaseCopy>
+          <figure className="mt-10">
+            {/* Shows only the BEFORE half of the account-creation comparison used under Solutions. */}
+            <div className="relative mx-auto aspect-[2048/800] w-full overflow-hidden rounded-[28px] md:max-w-[664px]">
+              <Image
+                src="/images/neurocycle/7aIw9mUZIU5YX51q6w8iNoKysY.png"
+                alt="BEFORE: Neurocycle splash screen and account form as they were before the redesign"
+                width={2048}
+                height={1603}
+                className="absolute left-0 top-0 h-auto w-full max-w-none"
+                sizes="(min-width: 768px) 664px, 100vw"
+              />
+            </div>
+          </figure>
+        </CaseSection>
 
         <CaseSection
           label="Problem"
@@ -117,7 +183,11 @@ export default function NeurocyclePage() {
         </div>
 
         <div className="mt-16">
-          <h3 className="case-type text-pink">
+          <p className="text-meta text-cream-soft">
+            Live in the app: Brain Prep exercises. The one shown here is a
+            visualization exercise.
+          </p>
+          <h3 className="case-type mt-3 text-pink">
             3. Replaced lengthy introductions with an optional engaging exercise
           </h3>
           <CaseList
